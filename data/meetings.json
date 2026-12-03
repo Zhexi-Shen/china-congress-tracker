@@ -1,5 +1,49 @@
 [
   {
+    "id": "119606",
+    "congress": "119",
+    "chamber": "House",
+    "date": "2026-12-10T15:00:00Z",
+    "type": "Hearing",
+    "status": "Rescheduled",
+    "title": "The Hidden Chokepoint: China’s Dominance in Pharmaceuticals",
+    "committees": "House Foreign Affairs East Asia and Pacific Subcommittee",
+    "url": "https://www.congress.gov/event/119th-congress/house-event/119606"
+  },
+  {
+    "id": "338918",
+    "congress": "119",
+    "chamber": "Senate",
+    "date": "2026-12-09T20:00:00Z",
+    "type": "Open Hearing",
+    "status": "Scheduled",
+    "title": "Hearings to examine how China-linked transnational criminal organizations affect the American people.",
+    "committees": "Senate Intelligence (Select)",
+    "url": "https://www.congress.gov/event/119th-Congress/senate-event/338918"
+  },
+  {
+    "id": "338900",
+    "congress": "119",
+    "chamber": "Senate",
+    "date": "2026-12-03T15:00:00Z",
+    "type": "Open Hearing",
+    "status": "Scheduled",
+    "title": "Oversight hearings to examine United States export controls.",
+    "committees": "Senate Banking, Housing, and Urban Affairs",
+    "url": "https://www.congress.gov/event/119th-Congress/senate-event/338900"
+  },
+  {
+    "id": "119617",
+    "congress": "119",
+    "chamber": "House",
+    "date": "2026-12-01T19:00:00Z",
+    "type": "Hearing",
+    "status": "Scheduled",
+    "title": "\"Beyond the Content: Small Businesses in America's Creator Economy.\"",
+    "committees": "House Small Business Subcommittee on Economic Growth, Tax, and Capital Access",
+    "url": "https://www.congress.gov/event/119th-congress/house-event/119617"
+  },
+  {
     "id": "119628",
     "congress": "119",
     "chamber": "House",
@@ -22,17 +66,6 @@
     "url": "https://www.congress.gov/event/119th-Congress/senate-event/338914"
   },
   {
-    "id": "119617",
-    "congress": "119",
-    "chamber": "House",
-    "date": "2026-12-01T19:00:00Z",
-    "type": "Hearing",
-    "status": "Scheduled",
-    "title": "\"Beyond the Content: Small Businesses in America's Creator Economy.\"",
-    "committees": "House Small Business Subcommittee on Economic Growth, Tax, and Capital Access",
-    "url": "https://www.congress.gov/event/119th-congress/house-event/119617"
-  },
-  {
     "id": "338860",
     "congress": "119",
     "chamber": "Senate",
@@ -42,17 +75,6 @@
     "title": "Hearings to examine the nominations of Peter A. Feldman, of the District of Columbia, to be a Commissioner of the Consumer Product Safety Commission, Christopher Mufarrige, of Texas, to be a Federal Trade Commissioner, and Loren Smith, Jr., of Virginia, to be an Assistant Secretary of Transportation.",
     "committees": "Senate Commerce, Science, and Transportation",
     "url": "https://www.congress.gov/event/119th-Congress/senate-event/338860"
-  },
-  {
-    "id": "338900",
-    "congress": "119",
-    "chamber": "Senate",
-    "date": "2026-12-03T15:00:00Z",
-    "type": "Open Hearing",
-    "status": "Scheduled",
-    "title": "Oversight hearings to examine United States export controls.",
-    "committees": "Senate Banking, Housing, and Urban Affairs",
-    "url": "https://www.congress.gov/event/119th-Congress/senate-event/338900"
   },
   {
     "id": "119593",
@@ -75,17 +97,6 @@
     "title": "Unlocking Central Asia: Advancing U.S. Economic and Strategic Opportunity",
     "committees": "House Foreign Affairs South and Central Asia Subcommittee",
     "url": "https://www.congress.gov/event/119th-congress/house-event/119605"
-  },
-  {
-    "id": "119606",
-    "congress": "119",
-    "chamber": "House",
-    "date": "2026-11-19T19:00:00Z",
-    "type": "Hearing",
-    "status": "Postponed",
-    "title": "The Hidden Chokepoint: China’s Dominance in Pharmaceuticals",
-    "committees": "House Foreign Affairs East Asia and Pacific Subcommittee",
-    "url": "https://www.congress.gov/event/119th-congress/house-event/119606"
   },
   {
     "id": "338841",
