@@ -1,5 +1,16 @@
 [
   {
+    "id": "119628",
+    "congress": "119",
+    "chamber": "House",
+    "date": "2026-12-09T15:00:00Z",
+    "type": "Hearing",
+    "status": "Scheduled",
+    "title": "“Protecting What You Make: Safeguarding America’s Intellectual Property.”",
+    "committees": "House Small Business",
+    "url": "https://www.congress.gov/event/119th-congress/house-event/119628"
+  },
+  {
     "id": "119606",
     "congress": "119",
     "chamber": "House",
@@ -42,17 +53,6 @@
     "title": "\"Beyond the Content: Small Businesses in America's Creator Economy.\"",
     "committees": "House Small Business Subcommittee on Economic Growth, Tax, and Capital Access",
     "url": "https://www.congress.gov/event/119th-congress/house-event/119617"
-  },
-  {
-    "id": "119628",
-    "congress": "119",
-    "chamber": "House",
-    "date": "2026-12-09T15:00:00Z",
-    "type": "Hearing",
-    "status": "Scheduled",
-    "title": "“Protecting What You Make: Safeguarding America’s Intellectual Property.”",
-    "committees": "House Small Business",
-    "url": "https://www.congress.gov/event/119th-congress/house-event/119628"
   },
   {
     "id": "338914",
