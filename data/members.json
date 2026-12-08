@@ -868,6 +868,15 @@
       },
       {
         "role": "Cosponsor",
+        "id": "119-sres-865",
+        "title": "A resolution expressing the sense of the Senate that the People's Republic of China has engaged in the arbitrary or wrongful detention of American academics and has otherwise harmed the prospects for scientific collaboration and people-to-people exchanges between the United States and the People's Republic of China.",
+        "introduced": "2026-12-07",
+        "latest_action_date": "2026-09-17",
+        "latest_action": "Referred to the Committee on Foreign Relations. (text: CR S4802)",
+        "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/865"
+      },
+      {
+        "role": "Cosponsor",
         "id": "119-s-5362",
         "title": "Assuring the Future of Tibet Act of 2026",
         "introduced": "2026-08-07",
@@ -885,7 +894,7 @@
         "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/409"
       }
     ],
-    "n_legislation": 5
+    "n_legislation": 6
   },
   {
     "bioguideId": "S001181",
@@ -2131,21 +2140,21 @@
       },
       {
         "role": "Cosponsor",
-        "id": "119-s-1694",
-        "title": "DHS Restrictions on Confucius Institutes and Chinese Entities of Concern Act",
-        "introduced": "2026-05-14",
-        "latest_action_date": "2025-05-08",
-        "latest_action": "Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
-        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1694"
-      },
-      {
-        "role": "Cosponsor",
         "id": "119-s-1772",
         "title": "Confronting CCP Human Rights Abusers Act",
         "introduced": "2026-05-14",
         "latest_action_date": "2025-05-15",
         "latest_action": "Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
         "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1772"
+      },
+      {
+        "role": "Cosponsor",
+        "id": "119-s-1694",
+        "title": "DHS Restrictions on Confucius Institutes and Chinese Entities of Concern Act",
+        "introduced": "2026-05-14",
+        "latest_action_date": "2025-05-08",
+        "latest_action": "Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
+        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1694"
       },
       {
         "role": "Cosponsor",
