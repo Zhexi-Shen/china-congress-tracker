@@ -1,14 +1,14 @@
 [
   {
-    "id": "119628",
+    "id": "338914",
     "congress": "119",
-    "chamber": "House",
-    "date": "2026-12-09T15:00:00Z",
-    "type": "Hearing",
+    "chamber": "Senate",
+    "date": "2026-12-08T15:00:00Z",
+    "type": "Open Business Meeting",
     "status": "Scheduled",
-    "title": "“Protecting What You Make: Safeguarding America’s Intellectual Property.”",
-    "committees": "House Small Business",
-    "url": "https://www.congress.gov/event/119th-congress/house-event/119628"
+    "title": "Business meeting to consider the nominations of Peter A. Feldman, of the District of Columbia, to be a Commissioner of the Consumer Product Safety Commission, Christopher Mufarrige, of Texas, to be a Federal Trade Commissioner, and Loren Smith, Jr., of Virginia, to be an Assistant Secretary of Transportation.",
+    "committees": "Senate Commerce, Science, and Transportation",
+    "url": "https://www.congress.gov/event/119th-Congress/senate-event/338914"
   },
   {
     "id": "119606",
@@ -20,6 +20,17 @@
     "title": "The Hidden Chokepoint: China’s Dominance in Pharmaceuticals",
     "committees": "House Foreign Affairs East Asia and Pacific Subcommittee",
     "url": "https://www.congress.gov/event/119th-congress/house-event/119606"
+  },
+  {
+    "id": "119628",
+    "congress": "119",
+    "chamber": "House",
+    "date": "2026-12-09T15:00:00Z",
+    "type": "Hearing",
+    "status": "Scheduled",
+    "title": "“Protecting What You Make: Safeguarding America’s Intellectual Property.”",
+    "committees": "House Small Business",
+    "url": "https://www.congress.gov/event/119th-congress/house-event/119628"
   },
   {
     "id": "338918",
@@ -53,17 +64,6 @@
     "title": "\"Beyond the Content: Small Businesses in America's Creator Economy.\"",
     "committees": "House Small Business Subcommittee on Economic Growth, Tax, and Capital Access",
     "url": "https://www.congress.gov/event/119th-congress/house-event/119617"
-  },
-  {
-    "id": "338914",
-    "congress": "119",
-    "chamber": "Senate",
-    "date": "2026-12-08T15:00:00Z",
-    "type": "Open Business Meeting",
-    "status": "Scheduled",
-    "title": "Business meeting to consider the nominations of Peter A. Feldman, of the District of Columbia, to be a Commissioner of the Consumer Product Safety Commission, Christopher Mufarrige, of Texas, to be a Federal Trade Commissioner, and Loren Smith, Jr., of Virginia, to be an Assistant Secretary of Transportation.",
-    "committees": "Senate Commerce, Science, and Transportation",
-    "url": "https://www.congress.gov/event/119th-Congress/senate-event/338914"
   },
   {
     "id": "338860",
