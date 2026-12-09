@@ -1,5 +1,16 @@
 [
   {
+    "id": "338964",
+    "congress": "119",
+    "chamber": "Senate",
+    "date": "2026-12-17T14:00:00Z",
+    "type": "Open Hearing",
+    "status": "Scheduled",
+    "title": "An oversight hearing to examine U.S. export controls.",
+    "committees": "Senate Banking, Housing, and Urban Affairs",
+    "url": "https://www.congress.gov/event/119th-Congress/senate-event/338964"
+  },
+  {
     "id": "338918",
     "congress": "119",
     "chamber": "Senate",
