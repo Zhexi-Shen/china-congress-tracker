@@ -11,6 +11,28 @@
     "url": "https://www.congress.gov/event/119th-congress/house-event/119628"
   },
   {
+    "id": "119606",
+    "congress": "119",
+    "chamber": "House",
+    "date": "2026-12-10T15:00:00Z",
+    "type": "Hearing",
+    "status": "Rescheduled",
+    "title": "The Hidden Chokepoint: China’s Dominance in Pharmaceuticals",
+    "committees": "House Foreign Affairs East Asia and Pacific Subcommittee",
+    "url": "https://www.congress.gov/event/119th-congress/house-event/119606"
+  },
+  {
+    "id": "119640",
+    "congress": "119",
+    "chamber": "House",
+    "date": "2026-12-16T15:00:00Z",
+    "type": "Hearing",
+    "status": "Scheduled",
+    "title": "American Strength and Our Enduring Competition with the CCP",
+    "committees": null,
+    "url": "https://www.congress.gov/event/119th-congress/house-event/119640"
+  },
+  {
     "id": "338964",
     "congress": "119",
     "chamber": "Senate",
@@ -31,17 +53,6 @@
     "title": "Hearings to examine how China-linked transnational criminal organizations affect the American people.",
     "committees": "Senate Intelligence (Select)",
     "url": "https://www.congress.gov/event/119th-Congress/senate-event/338918"
-  },
-  {
-    "id": "119606",
-    "congress": "119",
-    "chamber": "House",
-    "date": "2026-12-10T15:00:00Z",
-    "type": "Hearing",
-    "status": "Rescheduled",
-    "title": "The Hidden Chokepoint: China’s Dominance in Pharmaceuticals",
-    "committees": "House Foreign Affairs East Asia and Pacific Subcommittee",
-    "url": "https://www.congress.gov/event/119th-congress/house-event/119606"
   },
   {
     "id": "338914",

@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-10T05:52:05Z",
+  "generated_at": "2026-12-10T23:10:34Z",
   "congress": 119,
   "meeting_lookback_hours": 720,
   "counts": {
-    "bills": 245,
-    "meetings": 12,
+    "bills": 250,
+    "meetings": 13,
     "members": 27
   }
 }
