@@ -1648,6 +1648,15 @@
       },
       {
         "role": "Cosponsor",
+        "id": "119-s-5606",
+        "title": "Hong Konger Promise of Refuge Act",
+        "introduced": "2026-12-10",
+        "latest_action_date": "2026-09-30",
+        "latest_action": "Read twice and referred to the Committee on the Judiciary.",
+        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5606"
+      },
+      {
+        "role": "Cosponsor",
         "id": "119-sres-865",
         "title": "A resolution expressing the sense of the Senate that the People's Republic of China has engaged in the arbitrary or wrongful detention of American academics and has otherwise harmed the prospects for scientific collaboration and people-to-people exchanges between the United States and the People's Republic of China.",
         "introduced": "2026-09-17",
@@ -1818,7 +1827,7 @@
         "url": "https://www.congress.gov/bill/119th-congress/senate-bill/580"
       }
     ],
-    "n_legislation": 25
+    "n_legislation": 26
   },
   {
     "bioguideId": "R000618",
@@ -2782,18 +2791,9 @@
         "latest_action_date": "2026-04-29",
         "latest_action": "Read twice and referred to the Committee on Foreign Relations.",
         "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4432"
-      },
-      {
-        "role": "Cosponsor",
-        "id": "119-sres-677",
-        "title": "A resolution expressing the sense of the Senate that the President should prioritize securing the release of Pastor Jin Mingri, Pastor Gao Quanfu and his wife Pang Yu, Dr. Gulshan Abbas, and Jimmy Lai detained by the People's Republic of China during future engagements with Chinese President Xi Jinping.",
-        "introduced": "2026-04-16",
-        "latest_action_date": "2026-04-16",
-        "latest_action": "Referred to the Committee on Foreign Relations. (text: CR S1826)",
-        "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/677"
       }
     ],
-    "n_legislation": 10
+    "n_legislation": 9
   },
   {
     "bioguideId": "P000605",

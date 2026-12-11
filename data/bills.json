@@ -4,12 +4,12 @@
     "congress": "119",
     "bill": "HR",
     "number": "11272",
-    "title": "To prohibit the Export-Import Bank of the United States from financing certain imports from China, and for other purposes.",
+    "title": "EXIM China Imports Oversight Act",
     "policy_area": null,
     "is_econ_trade": true,
     "latest_action_date": "2026-12-09",
     "latest_action": "Referred to the House Committee on Financial Services.",
-    "update_date": "2026-12-10T09:06:42Z",
+    "update_date": "2026-12-11T04:23:34Z",
     "sponsors": [
       {
         "bioguideId": "T000486",
@@ -17,82 +17,6 @@
       }
     ],
     "url": "https://www.congress.gov/bill/119th-congress/house-bill/11272"
-  },
-  {
-    "id": "119-hr-11280",
-    "congress": "119",
-    "bill": "HR",
-    "number": "11280",
-    "title": "To reauthorize the China and Transformational Exports Program of the Export-Import Bank of the United States, to expand CTEP coverage to include commercial space technologies, and for other purposes.",
-    "policy_area": null,
-    "is_econ_trade": true,
-    "latest_action_date": "2026-12-09",
-    "latest_action": "Referred to the House Committee on Financial Services.",
-    "update_date": "2026-12-10T09:07:00Z",
-    "sponsors": [
-      {
-        "bioguideId": "G000587",
-        "fullName": "Rep. Garcia, Sylvia R. [D-TX-29]"
-      }
-    ],
-    "url": "https://www.congress.gov/bill/119th-congress/house-bill/11280"
-  },
-  {
-    "id": "119-hr-11287",
-    "congress": "119",
-    "bill": "HR",
-    "number": "11287",
-    "title": "To reauthorize the China and Transformational Exports Program of the Export-Import Bank of the United States, to expand CTEP coverage to include nuclear technologies, and for other purposes.",
-    "policy_area": null,
-    "is_econ_trade": true,
-    "latest_action_date": "2026-12-09",
-    "latest_action": "Referred to the House Committee on Financial Services.",
-    "update_date": "2026-12-10T09:06:51Z",
-    "sponsors": [
-      {
-        "bioguideId": "F000454",
-        "fullName": "Rep. Foster, Bill [D-IL-11]"
-      }
-    ],
-    "url": "https://www.congress.gov/bill/119th-congress/house-bill/11287"
-  },
-  {
-    "id": "119-hr-11285",
-    "congress": "119",
-    "bill": "HR",
-    "number": "11285",
-    "title": "To reauthorize the China and Transformational Exports Program of the Export-Import Bank of the United States, to expand CTEP coverage to include quantum and semiconductor technologies, and for other purposes.",
-    "policy_area": null,
-    "is_econ_trade": true,
-    "latest_action_date": "2026-12-09",
-    "latest_action": "Referred to the House Committee on Financial Services.",
-    "update_date": "2026-12-10T09:06:50Z",
-    "sponsors": [
-      {
-        "bioguideId": "L000607",
-        "fullName": "Rep. Liccardo, Sam T. [D-CA-16]"
-      }
-    ],
-    "url": "https://www.congress.gov/bill/119th-congress/house-bill/11285"
-  },
-  {
-    "id": "119-hr-11282",
-    "congress": "119",
-    "bill": "HR",
-    "number": "11282",
-    "title": "To reauthorize the China and Transformational Exports Program of the Export-Import Bank of the United States, to expand CTEP coverage to include personal protective equipment, and for other purposes.",
-    "policy_area": null,
-    "is_econ_trade": true,
-    "latest_action_date": "2026-12-09",
-    "latest_action": "Referred to the House Committee on Financial Services.",
-    "update_date": "2026-12-10T09:06:44Z",
-    "sponsors": [
-      {
-        "bioguideId": "V000130",
-        "fullName": "Rep. Vargas, Juan [D-CA-52]"
-      }
-    ],
-    "url": "https://www.congress.gov/bill/119th-congress/house-bill/11282"
   },
   {
     "id": "119-s-4600",
@@ -3629,25 +3553,6 @@
     "url": "https://www.congress.gov/bill/119th-congress/house-bill/1724"
   },
   {
-    "id": "119-s-1625",
-    "congress": "119",
-    "bill": "S",
-    "number": "1625",
-    "title": "SHIELD Against CCP Act",
-    "policy_area": "Immigration",
-    "is_econ_trade": false,
-    "latest_action_date": "2025-05-06",
-    "latest_action": "Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
-    "update_date": "2025-11-30T06:48:28Z",
-    "sponsors": [
-      {
-        "bioguideId": "C001056",
-        "fullName": "Sen. Cornyn, John [R-TX]"
-      }
-    ],
-    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1625"
-  },
-  {
     "id": "119-s-1623",
     "congress": "119",
     "bill": "S",
@@ -3665,6 +3570,25 @@
       }
     ],
     "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1623"
+  },
+  {
+    "id": "119-s-1625",
+    "congress": "119",
+    "bill": "S",
+    "number": "1625",
+    "title": "SHIELD Against CCP Act",
+    "policy_area": "Immigration",
+    "is_econ_trade": false,
+    "latest_action_date": "2025-05-06",
+    "latest_action": "Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
+    "update_date": "2025-11-30T06:48:28Z",
+    "sponsors": [
+      {
+        "bioguideId": "C001056",
+        "fullName": "Sen. Cornyn, John [R-TX]"
+      }
+    ],
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1625"
   },
   {
     "id": "119-hr-3197",
