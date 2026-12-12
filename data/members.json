@@ -2472,117 +2472,6 @@
     "n_legislation": 14
   },
   {
-    "bioguideId": "C001056",
-    "name": "Cornyn, John",
-    "state": "Texas",
-    "partyName": "Republican",
-    "chamber": "Senate",
-    "note": "Sponsor of 7 China-related bill(s)",
-    "watchlist": false,
-    "legislation": [
-      {
-        "role": "Sponsor",
-        "id": "119-s-5024",
-        "title": "Stop PRC Economic Espionage Act of 2026",
-        "introduced": "2026-07-16",
-        "latest_action_date": "2026-07-16",
-        "latest_action": "Read twice and referred to the Committee on the Judiciary.",
-        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5024"
-      },
-      {
-        "role": "Sponsor",
-        "id": "119-s-4723",
-        "title": "Eliminate PRC Organized Crime Act",
-        "introduced": "2026-06-09",
-        "latest_action_date": "2026-07-27",
-        "latest_action": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 518.",
-        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4723"
-      },
-      {
-        "role": "Sponsor",
-        "id": "119-s-3148",
-        "title": "END Illicit Chinese Tobacco Act",
-        "introduced": "2025-11-06",
-        "latest_action_date": "2025-11-06",
-        "latest_action": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
-        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3148"
-      },
-      {
-        "role": "Sponsor",
-        "id": "119-s-1711",
-        "title": "STOP China Act",
-        "introduced": "2025-05-12",
-        "latest_action_date": "2025-05-12",
-        "latest_action": "Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
-        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1711"
-      },
-      {
-        "role": "Sponsor",
-        "id": "119-s-1625",
-        "title": "SHIELD Against CCP Act",
-        "introduced": "2025-05-06",
-        "latest_action_date": "2025-05-06",
-        "latest_action": "Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
-        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1625"
-      },
-      {
-        "role": "Cosponsor",
-        "id": "119-s-5548",
-        "title": "Securing National Security Systems from Chinese Optical Transceivers Act of 2026",
-        "introduced": "2026-09-24",
-        "latest_action_date": "2026-09-24",
-        "latest_action": "Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
-        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5548"
-      },
-      {
-        "role": "Cosponsor",
-        "id": "119-s-4065",
-        "title": "STAND with Taiwan Act of 2026",
-        "introduced": "2026-03-11",
-        "latest_action_date": "2026-03-11",
-        "latest_action": "Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
-        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4065"
-      },
-      {
-        "role": "Cosponsor",
-        "id": "119-s-2960",
-        "title": "Deter PRC Aggression Against Taiwan Act",
-        "introduced": "2025-11-03",
-        "latest_action_date": "2025-10-30",
-        "latest_action": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 245.",
-        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2960"
-      },
-      {
-        "role": "Cosponsor",
-        "id": "119-sres-409",
-        "title": "A resolution recognizing the 74th anniversary of the signing of the Mutual Defense Treaty between the United States and the Philippines and the strong bilateral security alliance between our two nations in the wake of escalating aggression and political lawfare by the People's Republic of China in the South China Sea.",
-        "introduced": "2025-09-18",
-        "latest_action_date": "2025-10-30",
-        "latest_action": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 248.",
-        "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/409"
-      },
-      {
-        "role": "Cosponsor",
-        "id": "119-s-2657",
-        "title": "STOP China and Russia Act of 2025",
-        "introduced": "2025-08-01",
-        "latest_action_date": "2025-10-30",
-        "latest_action": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 241.",
-        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2657"
-      },
-      {
-        "role": "Cosponsor",
-        "id": "119-s-2502",
-        "title": "Preventing the Forced Return of Uyghurs Act of 2025",
-        "introduced": "2025-07-29",
-        "latest_action_date": "2025-07-29",
-        "latest_action": "Read twice and referred to the Committee on the Judiciary.",
-        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2502"
-      }
-    ],
-    "n_legislation": 11
-  },
-  {
     "bioguideId": "S001198",
     "name": "Sullivan, Dan",
     "state": "Alaska",
@@ -2692,6 +2581,108 @@
       }
     ],
     "n_legislation": 11
+  },
+  {
+    "bioguideId": "C001056",
+    "name": "Cornyn, John",
+    "state": "Texas",
+    "partyName": "Republican",
+    "chamber": "Senate",
+    "note": "Sponsor of 7 China-related bill(s)",
+    "watchlist": false,
+    "legislation": [
+      {
+        "role": "Sponsor",
+        "id": "119-s-5024",
+        "title": "Stop PRC Economic Espionage Act of 2026",
+        "introduced": "2026-07-16",
+        "latest_action_date": "2026-07-16",
+        "latest_action": "Read twice and referred to the Committee on the Judiciary.",
+        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5024"
+      },
+      {
+        "role": "Sponsor",
+        "id": "119-s-4723",
+        "title": "Eliminate PRC Organized Crime Act",
+        "introduced": "2026-06-09",
+        "latest_action_date": "2026-07-27",
+        "latest_action": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 518.",
+        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4723"
+      },
+      {
+        "role": "Sponsor",
+        "id": "119-s-3148",
+        "title": "END Illicit Chinese Tobacco Act",
+        "introduced": "2025-11-06",
+        "latest_action_date": "2025-11-06",
+        "latest_action": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
+        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3148"
+      },
+      {
+        "role": "Sponsor",
+        "id": "119-s-1711",
+        "title": "STOP China Act",
+        "introduced": "2025-05-12",
+        "latest_action_date": "2025-05-12",
+        "latest_action": "Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
+        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1711"
+      },
+      {
+        "role": "Sponsor",
+        "id": "119-s-1625",
+        "title": "SHIELD Against CCP Act",
+        "introduced": "2025-05-06",
+        "latest_action_date": "2025-05-06",
+        "latest_action": "Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
+        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1625"
+      },
+      {
+        "role": "Cosponsor",
+        "id": "119-s-5548",
+        "title": "Securing National Security Systems from Chinese Optical Transceivers Act of 2026",
+        "introduced": "2026-09-24",
+        "latest_action_date": "2026-09-24",
+        "latest_action": "Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
+        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5548"
+      },
+      {
+        "role": "Cosponsor",
+        "id": "119-s-4065",
+        "title": "STAND with Taiwan Act of 2026",
+        "introduced": "2026-03-11",
+        "latest_action_date": "2026-03-11",
+        "latest_action": "Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
+        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4065"
+      },
+      {
+        "role": "Cosponsor",
+        "id": "119-s-2960",
+        "title": "Deter PRC Aggression Against Taiwan Act",
+        "introduced": "2025-11-03",
+        "latest_action_date": "2025-10-30",
+        "latest_action": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 245.",
+        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2960"
+      },
+      {
+        "role": "Cosponsor",
+        "id": "119-sres-409",
+        "title": "A resolution recognizing the 74th anniversary of the signing of the Mutual Defense Treaty between the United States and the Philippines and the strong bilateral security alliance between our two nations in the wake of escalating aggression and political lawfare by the People's Republic of China in the South China Sea.",
+        "introduced": "2025-09-18",
+        "latest_action_date": "2025-10-30",
+        "latest_action": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 248.",
+        "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/409"
+      },
+      {
+        "role": "Cosponsor",
+        "id": "119-s-2657",
+        "title": "STOP China and Russia Act of 2025",
+        "introduced": "2025-08-01",
+        "latest_action_date": "2025-10-30",
+        "latest_action": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 241.",
+        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2657"
+      }
+    ],
+    "n_legislation": 10
   },
   {
     "bioguideId": "M001176",

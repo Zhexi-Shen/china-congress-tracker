@@ -1,5 +1,24 @@
 [
   {
+    "id": "119-s-5943",
+    "congress": "119",
+    "bill": "S",
+    "number": "5943",
+    "title": "A bill to extend and modify the Indo-Pacific Maritime Security Initiative.",
+    "policy_area": null,
+    "is_econ_trade": false,
+    "latest_action_date": "2026-12-11",
+    "latest_action": "Read twice and referred to the Committee on Foreign Relations.",
+    "update_date": "2026-12-12T11:56:31Z",
+    "sponsors": [
+      {
+        "bioguideId": "D000622",
+        "fullName": "Sen. Duckworth, Tammy [D-IL]"
+      }
+    ],
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5943"
+  },
+  {
     "id": "119-hr-11272",
     "congress": "119",
     "bill": "HR",
