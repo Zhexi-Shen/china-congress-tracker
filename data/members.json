@@ -597,90 +597,6 @@
     "n_legislation": 8
   },
   {
-    "bioguideId": "C001095",
-    "name": "Cotton, Tom",
-    "state": "Arkansas",
-    "partyName": "Republican",
-    "chamber": "Senate",
-    "note": "Intelligence / Armed Services",
-    "watchlist": true,
-    "legislation": [
-      {
-        "role": "Sponsor",
-        "id": "119-s-4939",
-        "title": "Countering CCP Act",
-        "introduced": "2026-06-24",
-        "latest_action_date": "2026-06-24",
-        "latest_action": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
-        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4939"
-      },
-      {
-        "role": "Sponsor",
-        "id": "119-s-4327",
-        "title": "Securing America’s Drug Supply from Communist China Act",
-        "introduced": "2026-04-16",
-        "latest_action_date": "2026-04-16",
-        "latest_action": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
-        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4327"
-      },
-      {
-        "role": "Sponsor",
-        "id": "119-s-4303",
-        "title": "ENDS Chinese Vapes Act of 2026",
-        "introduced": "2026-04-15",
-        "latest_action_date": "2026-04-15",
-        "latest_action": "Read twice and referred to the Committee on Finance.",
-        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4303"
-      },
-      {
-        "role": "Sponsor",
-        "id": "119-s-4077",
-        "title": "Trucking Security and CCP Disclosure Act of 2026",
-        "introduced": "2026-03-12",
-        "latest_action_date": "2026-03-12",
-        "latest_action": "Read twice and referred to the Committee on Armed Services.",
-        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4077"
-      },
-      {
-        "role": "Sponsor",
-        "id": "119-s-49",
-        "title": "Expel Illegal Chinese Police Act of 2025",
-        "introduced": "2025-01-09",
-        "latest_action_date": "2025-01-09",
-        "latest_action": "Read twice and referred to the Committee on Foreign Relations.",
-        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/49"
-      },
-      {
-        "role": "Cosponsor",
-        "id": "119-s-5024",
-        "title": "Stop PRC Economic Espionage Act of 2026",
-        "introduced": "2026-07-16",
-        "latest_action_date": "2026-07-16",
-        "latest_action": "Read twice and referred to the Committee on the Judiciary.",
-        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5024"
-      },
-      {
-        "role": "Cosponsor",
-        "id": "119-s-4586",
-        "title": "Blocking CCP Spy Tech Act of 2026",
-        "introduced": "2026-05-20",
-        "latest_action_date": "2026-05-20",
-        "latest_action": "Read twice and referred to the Select Committee on Intelligence.",
-        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4586"
-      },
-      {
-        "role": "Cosponsor",
-        "id": "119-sres-31",
-        "title": "A resolution calling on the Government of Panama to expel officials and interests of the People's Republic of China and terminate Chinese management of key Panamanian ports.",
-        "introduced": "2025-01-23",
-        "latest_action_date": "2025-01-23",
-        "latest_action": "Referred to the Committee on Foreign Relations. (text: CR S338-339)",
-        "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/31"
-      }
-    ],
-    "n_legislation": 8
-  },
-  {
     "bioguideId": "K000391",
     "name": "Krishnamoorthi, Raja",
     "state": "Illinois",
@@ -826,6 +742,81 @@
         "latest_action_date": "2025-03-21",
         "latest_action": "Referred to the Committee on Foreign Affairs, and in addition to the Committee on Financial Services, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/2246"
+      }
+    ],
+    "n_legislation": 7
+  },
+  {
+    "bioguideId": "C001095",
+    "name": "Cotton, Tom",
+    "state": "Arkansas",
+    "partyName": "Republican",
+    "chamber": "Senate",
+    "note": "Intelligence / Armed Services",
+    "watchlist": true,
+    "legislation": [
+      {
+        "role": "Sponsor",
+        "id": "119-s-4939",
+        "title": "Countering CCP Act",
+        "introduced": "2026-06-24",
+        "latest_action_date": "2026-06-24",
+        "latest_action": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
+        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4939"
+      },
+      {
+        "role": "Sponsor",
+        "id": "119-s-4327",
+        "title": "Securing America’s Drug Supply from Communist China Act",
+        "introduced": "2026-04-16",
+        "latest_action_date": "2026-04-16",
+        "latest_action": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
+        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4327"
+      },
+      {
+        "role": "Sponsor",
+        "id": "119-s-4303",
+        "title": "ENDS Chinese Vapes Act of 2026",
+        "introduced": "2026-04-15",
+        "latest_action_date": "2026-04-15",
+        "latest_action": "Read twice and referred to the Committee on Finance.",
+        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4303"
+      },
+      {
+        "role": "Sponsor",
+        "id": "119-s-4077",
+        "title": "Trucking Security and CCP Disclosure Act of 2026",
+        "introduced": "2026-03-12",
+        "latest_action_date": "2026-03-12",
+        "latest_action": "Read twice and referred to the Committee on Armed Services.",
+        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4077"
+      },
+      {
+        "role": "Sponsor",
+        "id": "119-s-49",
+        "title": "Expel Illegal Chinese Police Act of 2025",
+        "introduced": "2025-01-09",
+        "latest_action_date": "2025-01-09",
+        "latest_action": "Read twice and referred to the Committee on Foreign Relations.",
+        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/49"
+      },
+      {
+        "role": "Cosponsor",
+        "id": "119-s-5024",
+        "title": "Stop PRC Economic Espionage Act of 2026",
+        "introduced": "2026-07-16",
+        "latest_action_date": "2026-07-16",
+        "latest_action": "Read twice and referred to the Committee on the Judiciary.",
+        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5024"
+      },
+      {
+        "role": "Cosponsor",
+        "id": "119-s-4586",
+        "title": "Blocking CCP Spy Tech Act of 2026",
+        "introduced": "2026-05-20",
+        "latest_action_date": "2026-05-20",
+        "latest_action": "Read twice and referred to the Select Committee on Intelligence.",
+        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4586"
       }
     ],
     "n_legislation": 7
