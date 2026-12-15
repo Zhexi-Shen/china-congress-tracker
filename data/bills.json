@@ -1,5 +1,81 @@
 [
   {
+    "id": "119-hr-11406",
+    "congress": "119",
+    "bill": "HR",
+    "number": "11406",
+    "title": "To advance artificial intelligence safety and mitigate catastrophic risk through development of common standards for artificial intelligence model testing, evaluation, and verification, establish artificial intelligence diplomacy with the People's Republic of China, and for other purposes.",
+    "policy_area": null,
+    "is_econ_trade": false,
+    "latest_action_date": "2026-12-14",
+    "latest_action": "Referred to the Committee on Foreign Affairs, and in addition to the Committee on Science, Space, and Technology, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+    "update_date": "2026-12-15T09:05:29Z",
+    "sponsors": [
+      {
+        "bioguideId": "L000607",
+        "fullName": "Rep. Liccardo, Sam T. [D-CA-16]"
+      }
+    ],
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/11406"
+  },
+  {
+    "id": "119-hr-11409",
+    "congress": "119",
+    "bill": "HR",
+    "number": "11409",
+    "title": "To require an annual review with respect to United States nationals wrongfully detained in China, to impose certain sanctions to the extent that such wrongful detention persists, and to expand the authority of the Special Presidential Envoy for Hostage Affairs to address additional cases of concern involving non-United States nationals wrongfully detained by China, and for other purposes.",
+    "policy_area": null,
+    "is_econ_trade": true,
+    "latest_action_date": "2026-12-14",
+    "latest_action": "Referred to the Committee on Foreign Affairs, and in addition to the Committee on the Judiciary, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+    "update_date": "2026-12-15T09:05:36Z",
+    "sponsors": [
+      {
+        "bioguideId": "M001194",
+        "fullName": "Rep. Moolenaar, John R. [R-MI-2]"
+      }
+    ],
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/11409"
+  },
+  {
+    "id": "119-hr-11414",
+    "congress": "119",
+    "bill": "HR",
+    "number": "11414",
+    "title": "To reauthorize the China and Transformational Exports Program of the Export-Import Bank of the United States, to expand CTEP's telecommunications coverage, and for other purposes.",
+    "policy_area": null,
+    "is_econ_trade": true,
+    "latest_action_date": "2026-12-14",
+    "latest_action": "Referred to the House Committee on Financial Services.",
+    "update_date": "2026-12-15T09:05:50Z",
+    "sponsors": [
+      {
+        "bioguideId": "P000617",
+        "fullName": "Rep. Pressley, Ayanna [D-MA-7]"
+      }
+    ],
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/11414"
+  },
+  {
+    "id": "119-s-5950",
+    "congress": "119",
+    "bill": "S",
+    "number": "5950",
+    "title": "A bill to amend title 18, United States Code, to prohibit United States persons from advancing artificial intelligence capabilities within the People's Republic of China, and for other purposes.",
+    "policy_area": null,
+    "is_econ_trade": false,
+    "latest_action_date": "2026-12-14",
+    "latest_action": "Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
+    "update_date": "2026-12-15T11:56:24Z",
+    "sponsors": [
+      {
+        "bioguideId": "H001089",
+        "fullName": "Sen. Hawley, Josh [R-MO]"
+      }
+    ],
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5950"
+  },
+  {
     "id": "119-s-5943",
     "congress": "119",
     "bill": "S",
@@ -3733,7 +3809,7 @@
     "is_econ_trade": false,
     "latest_action_date": "2025-04-09",
     "latest_action": "Referred to the House Committee on Energy and Commerce.",
-    "update_date": "2025-10-11T08:05:38Z",
+    "update_date": "2026-12-14T23:30:35Z",
     "sponsors": [
       {
         "bioguideId": "W000814",

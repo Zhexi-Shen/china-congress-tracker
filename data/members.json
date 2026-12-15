@@ -10,6 +10,15 @@
     "legislation": [
       {
         "role": "Sponsor",
+        "id": "119-hr-11409",
+        "title": "To require an annual review with respect to United States nationals wrongfully detained in China, to impose certain sanctions to the extent that such wrongful detention persists, and to expand the authority of the Special Presidential Envoy for Hostage Affairs to address additional cases of concern involving non-United States nationals wrongfully detained by China, and for other purposes.",
+        "introduced": "2026-12-14",
+        "latest_action_date": "2026-12-14",
+        "latest_action": "Referred to the Committee on Foreign Affairs, and in addition to the Committee on the Judiciary, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/11409"
+      },
+      {
+        "role": "Sponsor",
         "id": "119-hres-1570",
         "title": "Marking the eighth anniversary of the unjust imprisonment of Dr. Gulshan Abbas by the Government of the People's Republic of China, condemning the use of transnational repression to retaliate against the exercise of free speech in the United States, and calling for her immediate and unconditional release.",
         "introduced": "2026-09-21",
@@ -297,7 +306,7 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-resolution/148"
       }
     ],
-    "n_legislation": 32
+    "n_legislation": 33
   },
   {
     "bioguideId": "Y000064",
