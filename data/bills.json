@@ -1,5 +1,43 @@
 [
   {
+    "id": "119-s-5959",
+    "congress": "119",
+    "bill": "S",
+    "number": "5959",
+    "title": "A bill to require an annual review with respect to United States nationals wrongfully detained in China, to impose certain sanctions to the extent that such wrongful detention persists, and to expand the authority of the Special Presidential Envoy for Hostage Affairs to address additional cases of concern involving non-United States nationals wrongfully detained by China, and for other purposes.",
+    "policy_area": null,
+    "is_econ_trade": true,
+    "latest_action_date": "2026-12-15",
+    "latest_action": "Read twice and referred to the Committee on Foreign Relations.",
+    "update_date": "2026-12-16T11:56:24Z",
+    "sponsors": [
+      {
+        "bioguideId": "C001114",
+        "fullName": "Sen. Curtis, John R. [R-UT]"
+      }
+    ],
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5959"
+  },
+  {
+    "id": "119-hr-11449",
+    "congress": "119",
+    "bill": "HR",
+    "number": "11449",
+    "title": "To reauthorize the China and Transformational Exports Program of the Export-Import Bank of the United States, to expand CTEP coverage to include Russia, where nuclear energy technologies are concerned, and for other purposes.",
+    "policy_area": null,
+    "is_econ_trade": true,
+    "latest_action_date": "2026-12-15",
+    "latest_action": "Referred to the House Committee on Financial Services.",
+    "update_date": "2026-12-16T09:07:05Z",
+    "sponsors": [
+      {
+        "bioguideId": "L000562",
+        "fullName": "Rep. Lynch, Stephen F. [D-MA-8]"
+      }
+    ],
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/11449"
+  },
+  {
     "id": "119-s-5950",
     "congress": "119",
     "bill": "S",
@@ -3163,7 +3201,7 @@
     "is_econ_trade": false,
     "latest_action_date": "2025-07-23",
     "latest_action": "Referred to the Committee on Agriculture, and in addition to the Committee on Foreign Affairs, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
-    "update_date": "2026-11-17T16:18:18Z",
+    "update_date": "2026-12-16T09:07:23Z",
     "sponsors": [
       {
         "bioguideId": "M001211",

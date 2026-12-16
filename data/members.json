@@ -1589,9 +1589,18 @@
     "state": "Utah",
     "partyName": "Republican",
     "chamber": "Senate",
-    "note": "Sponsor of 6 China-related bill(s)",
+    "note": "Sponsor of 7 China-related bill(s)",
     "watchlist": false,
     "legislation": [
+      {
+        "role": "Sponsor",
+        "id": "119-s-5959",
+        "title": "A bill to require an annual review with respect to United States nationals wrongfully detained in China, to impose certain sanctions to the extent that such wrongful detention persists, and to expand the authority of the Special Presidential Envoy for Hostage Affairs to address additional cases of concern involving non-United States nationals wrongfully detained by China, and for other purposes.",
+        "introduced": "2026-12-15",
+        "latest_action_date": "2026-12-15",
+        "latest_action": "Read twice and referred to the Committee on Foreign Relations.",
+        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5959"
+      },
       {
         "role": "Sponsor",
         "id": "119-s-4294",
@@ -1816,15 +1825,6 @@
         "latest_action_date": "2025-01-23",
         "latest_action": "Read twice and referred to the Committee on Finance.",
         "url": "https://www.congress.gov/bill/119th-congress/senate-bill/199"
-      },
-      {
-        "role": "Cosponsor",
-        "id": "119-s-580",
-        "title": "Combating CCP Labor Abuses Act of 2026",
-        "introduced": "2025-02-13",
-        "latest_action_date": "2026-11-20",
-        "latest_action": "Held at the desk.",
-        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/580"
       }
     ],
     "n_legislation": 26
@@ -2149,21 +2149,21 @@
       },
       {
         "role": "Cosponsor",
-        "id": "119-s-1772",
-        "title": "Confronting CCP Human Rights Abusers Act",
-        "introduced": "2026-05-14",
-        "latest_action_date": "2025-05-15",
-        "latest_action": "Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
-        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1772"
-      },
-      {
-        "role": "Cosponsor",
         "id": "119-s-1694",
         "title": "DHS Restrictions on Confucius Institutes and Chinese Entities of Concern Act",
         "introduced": "2026-05-14",
         "latest_action_date": "2025-05-08",
         "latest_action": "Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
         "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1694"
+      },
+      {
+        "role": "Cosponsor",
+        "id": "119-s-1772",
+        "title": "Confronting CCP Human Rights Abusers Act",
+        "introduced": "2026-05-14",
+        "latest_action_date": "2025-05-15",
+        "latest_action": "Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
+        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1772"
       },
       {
         "role": "Cosponsor",
