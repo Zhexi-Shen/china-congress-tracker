@@ -1,22 +1,22 @@
 [
   {
-    "id": "119-hr-11406",
+    "id": "119-s-5950",
     "congress": "119",
-    "bill": "HR",
-    "number": "11406",
-    "title": "To advance artificial intelligence safety and mitigate catastrophic risk through development of common standards for artificial intelligence model testing, evaluation, and verification, establish artificial intelligence diplomacy with the People's Republic of China, and for other purposes.",
+    "bill": "S",
+    "number": "5950",
+    "title": "A bill to amend title 18, United States Code, to prohibit United States persons from advancing artificial intelligence capabilities within the People's Republic of China, and for other purposes.",
     "policy_area": null,
     "is_econ_trade": false,
     "latest_action_date": "2026-12-14",
-    "latest_action": "Referred to the Committee on Foreign Affairs, and in addition to the Committee on Science, Space, and Technology, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
-    "update_date": "2026-12-15T09:05:29Z",
+    "latest_action": "Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
+    "update_date": "2026-12-15T11:56:24Z",
     "sponsors": [
       {
-        "bioguideId": "L000607",
-        "fullName": "Rep. Liccardo, Sam T. [D-CA-16]"
+        "bioguideId": "H001089",
+        "fullName": "Sen. Hawley, Josh [R-MO]"
       }
     ],
-    "url": "https://www.congress.gov/bill/119th-congress/house-bill/11406"
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5950"
   },
   {
     "id": "119-hr-11409",
@@ -38,6 +38,25 @@
     "url": "https://www.congress.gov/bill/119th-congress/house-bill/11409"
   },
   {
+    "id": "119-hr-11406",
+    "congress": "119",
+    "bill": "HR",
+    "number": "11406",
+    "title": "To advance artificial intelligence safety and mitigate catastrophic risk through development of common standards for artificial intelligence model testing, evaluation, and verification, establish artificial intelligence diplomacy with the People's Republic of China, and for other purposes.",
+    "policy_area": null,
+    "is_econ_trade": false,
+    "latest_action_date": "2026-12-14",
+    "latest_action": "Referred to the Committee on Foreign Affairs, and in addition to the Committee on Science, Space, and Technology, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+    "update_date": "2026-12-15T09:05:29Z",
+    "sponsors": [
+      {
+        "bioguideId": "L000607",
+        "fullName": "Rep. Liccardo, Sam T. [D-CA-16]"
+      }
+    ],
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/11406"
+  },
+  {
     "id": "119-hr-11414",
     "congress": "119",
     "bill": "HR",
@@ -55,25 +74,6 @@
       }
     ],
     "url": "https://www.congress.gov/bill/119th-congress/house-bill/11414"
-  },
-  {
-    "id": "119-s-5950",
-    "congress": "119",
-    "bill": "S",
-    "number": "5950",
-    "title": "A bill to amend title 18, United States Code, to prohibit United States persons from advancing artificial intelligence capabilities within the People's Republic of China, and for other purposes.",
-    "policy_area": null,
-    "is_econ_trade": false,
-    "latest_action_date": "2026-12-14",
-    "latest_action": "Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
-    "update_date": "2026-12-15T11:56:24Z",
-    "sponsors": [
-      {
-        "bioguideId": "H001089",
-        "fullName": "Sen. Hawley, Josh [R-MO]"
-      }
-    ],
-    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5950"
   },
   {
     "id": "119-s-5943",
@@ -1301,7 +1301,7 @@
     "is_econ_trade": false,
     "latest_action_date": "2026-05-13",
     "latest_action": "Ordered to be Reported in the Nature of a Substitute by the Yeas and Nays: 45 - 0.",
-    "update_date": "2026-09-19T23:35:52Z",
+    "update_date": "2026-12-15T22:20:43Z",
     "sponsors": [
       {
         "bioguideId": "P000605",
@@ -3695,7 +3695,7 @@
     "is_econ_trade": false,
     "latest_action_date": "2025-05-05",
     "latest_action": "Referred to the House Committee on Financial Services.",
-    "update_date": "2026-03-18T08:06:34Z",
+    "update_date": "2026-12-15T21:50:05Z",
     "sponsors": [
       {
         "bioguideId": "N000193",
