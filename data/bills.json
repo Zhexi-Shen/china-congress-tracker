@@ -1,5 +1,100 @@
 [
   {
+    "id": "119-s-5998",
+    "congress": "119",
+    "bill": "S",
+    "number": "5998",
+    "title": "A bill to establish the Funding Indo-Pacific Readiness and Enhancing Stockpiles Fund for the purpose of deterring the People's Republic of China, and for other purposes.",
+    "policy_area": null,
+    "is_econ_trade": false,
+    "latest_action_date": "2026-12-16",
+    "latest_action": "Read twice and referred to the Committee on Armed Services.",
+    "update_date": "2026-12-17T11:56:21Z",
+    "sponsors": [
+      {
+        "bioguideId": "S001232",
+        "fullName": "Sen. Sheehy, Tim [R-MT]"
+      }
+    ],
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5998"
+  },
+  {
+    "id": "119-hr-11505",
+    "congress": "119",
+    "bill": "HR",
+    "number": "11505",
+    "title": "To establish United States policy to promote the appropriate graduation of the People's Republic of China from international financial institution assistance, to promote fair competition in international financial institution procurement involving state-owned enterprises, and for other purposes.",
+    "policy_area": null,
+    "is_econ_trade": false,
+    "latest_action_date": "2026-12-16",
+    "latest_action": "Referred to the House Committee on Financial Services.",
+    "update_date": "2026-12-17T12:30:05Z",
+    "sponsors": [
+      {
+        "bioguideId": "M001194",
+        "fullName": "Rep. Moolenaar, John R. [R-MI-2]"
+      }
+    ],
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/11505"
+  },
+  {
+    "id": "119-hr-11504",
+    "congress": "119",
+    "bill": "HR",
+    "number": "11504",
+    "title": "To require China-based issuers to disclose certain foreign government listing support and proceeds and identify the beneficial purchasers of shares allocated in certain initial public offerings.",
+    "policy_area": null,
+    "is_econ_trade": false,
+    "latest_action_date": "2026-12-16",
+    "latest_action": "Referred to the House Committee on Financial Services.",
+    "update_date": "2026-12-17T12:30:24Z",
+    "sponsors": [
+      {
+        "bioguideId": "M001194",
+        "fullName": "Rep. Moolenaar, John R. [R-MI-2]"
+      }
+    ],
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/11504"
+  },
+  {
+    "id": "119-hr-11468",
+    "congress": "119",
+    "bill": "HR",
+    "number": "11468",
+    "title": "To reauthorize the China and Transformational Exports Program of the Export-Import Bank of the United States, to expand CTEP coverage to include critical minerals, and for other purposes.",
+    "policy_area": null,
+    "is_econ_trade": true,
+    "latest_action_date": "2026-12-16",
+    "latest_action": "Referred to the House Committee on Financial Services.",
+    "update_date": "2026-12-17T12:30:31Z",
+    "sponsors": [
+      {
+        "bioguideId": "H001047",
+        "fullName": "Rep. Himes, James A. [D-CT-4]"
+      }
+    ],
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/11468"
+  },
+  {
+    "id": "119-hr-11503",
+    "congress": "119",
+    "bill": "HR",
+    "number": "11503",
+    "title": "To amend the Securities Exchange Act of 1934 to establish enhanced disclosure and audit requirements for certain Chinese issuers identified under specified national security authorities, to require enhanced review of such issuers by the Securities and Exchange Commission, and for other purposes.",
+    "policy_area": null,
+    "is_econ_trade": false,
+    "latest_action_date": "2026-12-16",
+    "latest_action": "Referred to the House Committee on Financial Services.",
+    "update_date": "2026-12-17T12:30:39Z",
+    "sponsors": [
+      {
+        "bioguideId": "M001194",
+        "fullName": "Rep. Moolenaar, John R. [R-MI-2]"
+      }
+    ],
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/11503"
+  },
+  {
     "id": "119-s-5959",
     "congress": "119",
     "bill": "S",

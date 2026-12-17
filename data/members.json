@@ -10,6 +10,33 @@
     "legislation": [
       {
         "role": "Sponsor",
+        "id": "119-hr-11503",
+        "title": "To amend the Securities Exchange Act of 1934 to establish enhanced disclosure and audit requirements for certain Chinese issuers identified under specified national security authorities, to require enhanced review of such issuers by the Securities and Exchange Commission, and for other purposes.",
+        "introduced": "2026-12-16",
+        "latest_action_date": "2026-12-16",
+        "latest_action": "Referred to the House Committee on Financial Services.",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/11503"
+      },
+      {
+        "role": "Sponsor",
+        "id": "119-hr-11504",
+        "title": "To require China-based issuers to disclose certain foreign government listing support and proceeds and identify the beneficial purchasers of shares allocated in certain initial public offerings.",
+        "introduced": "2026-12-16",
+        "latest_action_date": "2026-12-16",
+        "latest_action": "Referred to the House Committee on Financial Services.",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/11504"
+      },
+      {
+        "role": "Sponsor",
+        "id": "119-hr-11505",
+        "title": "To establish United States policy to promote the appropriate graduation of the People's Republic of China from international financial institution assistance, to promote fair competition in international financial institution procurement involving state-owned enterprises, and for other purposes.",
+        "introduced": "2026-12-16",
+        "latest_action_date": "2026-12-16",
+        "latest_action": "Referred to the House Committee on Financial Services.",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/11505"
+      },
+      {
+        "role": "Sponsor",
         "id": "119-hr-11409",
         "title": "To require an annual review with respect to United States nationals wrongfully detained in China, to impose certain sanctions to the extent that such wrongful detention persists, and to expand the authority of the Special Presidential Envoy for Hostage Affairs to address additional cases of concern involving non-United States nationals wrongfully detained by China, and for other purposes.",
         "introduced": "2026-12-14",
@@ -306,7 +333,7 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-resolution/148"
       }
     ],
-    "n_legislation": 33
+    "n_legislation": 36
   },
   {
     "bioguideId": "Y000064",
@@ -1570,18 +1597,9 @@
         "latest_action_date": "2025-02-25",
         "latest_action": "Read twice and referred to the Committee on Foreign Relations.",
         "url": "https://www.congress.gov/bill/119th-congress/senate-bill/715"
-      },
-      {
-        "role": "Cosponsor",
-        "id": "119-s-330",
-        "title": "CCP IP Act",
-        "introduced": "2025-06-12",
-        "latest_action_date": "2025-07-23",
-        "latest_action": "Committee on Small Business and Entrepreneurship. Hearings held.",
-        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/330"
       }
     ],
-    "n_legislation": 35
+    "n_legislation": 34
   },
   {
     "bioguideId": "C001114",
@@ -2149,21 +2167,21 @@
       },
       {
         "role": "Cosponsor",
-        "id": "119-s-1694",
-        "title": "DHS Restrictions on Confucius Institutes and Chinese Entities of Concern Act",
-        "introduced": "2026-05-14",
-        "latest_action_date": "2025-05-08",
-        "latest_action": "Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
-        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1694"
-      },
-      {
-        "role": "Cosponsor",
         "id": "119-s-1772",
         "title": "Confronting CCP Human Rights Abusers Act",
         "introduced": "2026-05-14",
         "latest_action_date": "2025-05-15",
         "latest_action": "Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
         "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1772"
+      },
+      {
+        "role": "Cosponsor",
+        "id": "119-s-1694",
+        "title": "DHS Restrictions on Confucius Institutes and Chinese Entities of Concern Act",
+        "introduced": "2026-05-14",
+        "latest_action_date": "2025-05-08",
+        "latest_action": "Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
+        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1694"
       },
       {
         "role": "Cosponsor",
