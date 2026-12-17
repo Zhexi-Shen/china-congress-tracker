@@ -1,16 +1,5 @@
 [
   {
-    "id": "119640",
-    "congress": "119",
-    "chamber": "House",
-    "date": "2026-12-16T15:00:00Z",
-    "type": "Hearing",
-    "status": "Scheduled",
-    "title": "American Strength and Our Enduring Competition with the CCP",
-    "committees": null,
-    "url": "https://www.congress.gov/event/119th-Congress/house-event/119640"
-  },
-  {
     "id": "119628",
     "congress": "119",
     "chamber": "House",
@@ -20,6 +9,17 @@
     "title": "“Protecting What You Make: Safeguarding America’s Intellectual Property.”",
     "committees": "House Small Business",
     "url": "https://www.congress.gov/event/119th-congress/house-event/119628"
+  },
+  {
+    "id": "119640",
+    "congress": "119",
+    "chamber": "House",
+    "date": "2026-12-16T15:00:00Z",
+    "type": "Hearing",
+    "status": "Scheduled",
+    "title": "American Strength and Our Enduring Competition with the CCP",
+    "committees": null,
+    "url": "https://www.congress.gov/event/119th-Congress/house-event/119640"
   },
   {
     "id": "119606",
