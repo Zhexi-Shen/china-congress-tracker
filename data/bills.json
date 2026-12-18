@@ -1,5 +1,43 @@
 [
   {
+    "id": "119-hr-11572",
+    "congress": "119",
+    "bill": "HR",
+    "number": "11572",
+    "title": "To prohibit index funds from investing in Chinese companies, and for other purposes.",
+    "policy_area": null,
+    "is_econ_trade": false,
+    "latest_action_date": "2026-12-17",
+    "latest_action": "Referred to the House Committee on Financial Services.",
+    "update_date": "2026-12-18T09:07:20Z",
+    "sponsors": [
+      {
+        "bioguideId": "S000344",
+        "fullName": "Rep. Sherman, Brad [D-CA-32]"
+      }
+    ],
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/11572"
+  },
+  {
+    "id": "119-hr-11570",
+    "congress": "119",
+    "bill": "HR",
+    "number": "11570",
+    "title": "To amend the Securities Exchange Act of 1934 to require disclosures with respect to certain financial risks relating to the People's Republic of China, and for other purposes.",
+    "policy_area": null,
+    "is_econ_trade": false,
+    "latest_action_date": "2026-12-17",
+    "latest_action": "Referred to the House Committee on Financial Services.",
+    "update_date": "2026-12-18T09:07:35Z",
+    "sponsors": [
+      {
+        "bioguideId": "S000344",
+        "fullName": "Rep. Sherman, Brad [D-CA-32]"
+      }
+    ],
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/11570"
+  },
+  {
     "id": "119-s-5998",
     "congress": "119",
     "bill": "S",

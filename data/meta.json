@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-18T09:59:13Z",
+  "generated_at": "2026-12-18T16:36:09Z",
   "congress": 119,
   "meeting_lookback_hours": 720,
   "counts": {
-    "bills": 257,
+    "bills": 259,
     "meetings": 12,
     "members": 27
   }
