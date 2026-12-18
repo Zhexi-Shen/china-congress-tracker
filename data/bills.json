@@ -57,25 +57,6 @@
     "url": "https://www.congress.gov/bill/119th-congress/house-bill/11504"
   },
   {
-    "id": "119-hr-11468",
-    "congress": "119",
-    "bill": "HR",
-    "number": "11468",
-    "title": "To reauthorize the China and Transformational Exports Program of the Export-Import Bank of the United States, to expand CTEP coverage to include critical minerals, and for other purposes.",
-    "policy_area": null,
-    "is_econ_trade": true,
-    "latest_action_date": "2026-12-16",
-    "latest_action": "Referred to the House Committee on Financial Services.",
-    "update_date": "2026-12-17T12:30:31Z",
-    "sponsors": [
-      {
-        "bioguideId": "H001047",
-        "fullName": "Rep. Himes, James A. [D-CT-4]"
-      }
-    ],
-    "url": "https://www.congress.gov/bill/119th-congress/house-bill/11468"
-  },
-  {
     "id": "119-hr-11503",
     "congress": "119",
     "bill": "HR",
