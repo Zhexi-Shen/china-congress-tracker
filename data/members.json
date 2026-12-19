@@ -1588,18 +1588,9 @@
         "latest_action_date": "2025-07-21",
         "latest_action": "Read twice and referred to the Committee on Foreign Relations. (text: CR S4506)",
         "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2362"
-      },
-      {
-        "role": "Cosponsor",
-        "id": "119-s-715",
-        "title": "No American Land for Communist China Act",
-        "introduced": "2025-06-24",
-        "latest_action_date": "2025-02-25",
-        "latest_action": "Read twice and referred to the Committee on Foreign Relations.",
-        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/715"
       }
     ],
-    "n_legislation": 34
+    "n_legislation": 33
   },
   {
     "bioguideId": "C001114",
@@ -1613,7 +1604,7 @@
       {
         "role": "Sponsor",
         "id": "119-s-5959",
-        "title": "A bill to require an annual review with respect to United States nationals wrongfully detained in China, to impose certain sanctions to the extent that such wrongful detention persists, and to expand the authority of the Special Presidential Envoy for Hostage Affairs to address additional cases of concern involving non-United States nationals wrongfully detained by China, and for other purposes.",
+        "title": "China Wrongful Detention Accountability Act",
         "introduced": "2026-12-15",
         "latest_action_date": "2026-12-15",
         "latest_action": "Read twice and referred to the Committee on Foreign Relations.",
