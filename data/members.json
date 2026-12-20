@@ -2748,15 +2748,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3655"
       },
       {
-        "role": "Sponsor",
-        "id": "119-s-2684",
-        "title": "United States - Taiwan Partnership in the Americas Act",
-        "introduced": "2025-09-02",
-        "latest_action_date": "2025-10-30",
-        "latest_action": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 242.",
-        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2684"
-      },
-      {
         "role": "Cosponsor",
         "id": "119-s-5404",
         "title": "Jimmy Lai Hong Kong Political Prisoner Accountability Act of 2026",
@@ -2793,7 +2784,7 @@
         "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4432"
       }
     ],
-    "n_legislation": 9
+    "n_legislation": 8
   },
   {
     "bioguideId": "P000605",
