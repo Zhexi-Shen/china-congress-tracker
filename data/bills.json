@@ -237,7 +237,7 @@
     "is_econ_trade": false,
     "latest_action_date": "2026-12-02",
     "latest_action": "Held at the desk.",
-    "update_date": "2026-12-22T08:50:21Z",
+    "update_date": "2026-12-22T16:50:23Z",
     "sponsors": [
       {
         "bioguideId": "D000622",
@@ -750,7 +750,7 @@
     "is_econ_trade": false,
     "latest_action_date": "2026-07-27",
     "latest_action": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 518.",
-    "update_date": "2026-12-22T08:50:20Z",
+    "update_date": "2026-12-22T16:50:23Z",
     "sponsors": [
       {
         "bioguideId": "C001056",
@@ -769,7 +769,7 @@
     "is_econ_trade": false,
     "latest_action_date": "2026-07-27",
     "latest_action": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 496.",
-    "update_date": "2026-12-22T07:50:27Z",
+    "update_date": "2026-12-22T15:50:23Z",
     "sponsors": [
       {
         "bioguideId": "C001114",
@@ -788,7 +788,7 @@
     "is_econ_trade": false,
     "latest_action_date": "2026-07-27",
     "latest_action": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 507.",
-    "update_date": "2026-12-22T08:50:19Z",
+    "update_date": "2026-12-22T16:50:22Z",
     "sponsors": [
       {
         "bioguideId": "M001176",
@@ -2004,7 +2004,7 @@
     "is_econ_trade": false,
     "latest_action_date": "2026-02-10",
     "latest_action": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 325.",
-    "update_date": "2026-12-22T08:50:24Z",
+    "update_date": "2026-12-22T15:50:26Z",
     "sponsors": [
       {
         "bioguideId": "R000618",
@@ -2213,7 +2213,7 @@
     "is_econ_trade": false,
     "latest_action_date": "2026-01-05",
     "latest_action": "Read twice and referred to the Committee on Foreign Relations.",
-    "update_date": "2026-01-08T17:55:20Z",
+    "update_date": "2026-12-22T14:20:51Z",
     "sponsors": [
       {
         "bioguideId": "P000603",
@@ -2221,25 +2221,6 @@
       }
     ],
     "url": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/101"
-  },
-  {
-    "id": "119-s-3574",
-    "congress": "119",
-    "bill": "S",
-    "number": "3574",
-    "title": "Ending Chinese Lawfare Act",
-    "policy_area": "International Affairs",
-    "is_econ_trade": false,
-    "latest_action_date": "2025-12-18",
-    "latest_action": "Read twice and referred to the Committee on the Judiciary.",
-    "update_date": "2026-08-10T11:51:27Z",
-    "sponsors": [
-      {
-        "bioguideId": "S001227",
-        "fullName": "Sen. Schmitt, Eric [R-MO]"
-      }
-    ],
-    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3574"
   },
   {
     "id": "119-s-3566",
@@ -2259,6 +2240,25 @@
       }
     ],
     "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3566"
+  },
+  {
+    "id": "119-s-3574",
+    "congress": "119",
+    "bill": "S",
+    "number": "3574",
+    "title": "Ending Chinese Lawfare Act",
+    "policy_area": "International Affairs",
+    "is_econ_trade": false,
+    "latest_action_date": "2025-12-18",
+    "latest_action": "Read twice and referred to the Committee on the Judiciary.",
+    "update_date": "2026-08-10T11:51:27Z",
+    "sponsors": [
+      {
+        "bioguideId": "S001227",
+        "fullName": "Sen. Schmitt, Eric [R-MO]"
+      }
+    ],
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3574"
   },
   {
     "id": "119-hr-6909",
@@ -2650,7 +2650,7 @@
     "is_econ_trade": false,
     "latest_action_date": "2025-10-30",
     "latest_action": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 241.",
-    "update_date": "2026-12-22T08:50:26Z",
+    "update_date": "2026-12-22T16:50:28Z",
     "sponsors": [
       {
         "bioguideId": "S001181",
@@ -2669,7 +2669,7 @@
     "is_econ_trade": false,
     "latest_action_date": "2025-10-30",
     "latest_action": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 245.",
-    "update_date": "2026-12-22T07:50:31Z",
+    "update_date": "2026-12-22T15:50:28Z",
     "sponsors": [
       {
         "bioguideId": "R000584",
@@ -2992,7 +2992,7 @@
     "is_econ_trade": true,
     "latest_action_date": "2025-09-03",
     "latest_action": "Received in the Senate and Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
-    "update_date": "2026-12-22T08:50:29Z",
+    "update_date": "2026-12-22T16:50:31Z",
     "sponsors": [
       {
         "bioguideId": "B001282",
@@ -3220,7 +3220,7 @@
     "is_econ_trade": true,
     "latest_action_date": "2025-07-24",
     "latest_action": "Received in the Senate and Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
-    "update_date": "2026-12-22T08:50:29Z",
+    "update_date": "2026-12-22T16:50:31Z",
     "sponsors": [
       {
         "bioguideId": "W000816",
