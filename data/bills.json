@@ -152,25 +152,6 @@
     "url": "https://www.congress.gov/bill/119th-congress/house-bill/11409"
   },
   {
-    "id": "119-hr-11406",
-    "congress": "119",
-    "bill": "HR",
-    "number": "11406",
-    "title": "To advance artificial intelligence safety and mitigate catastrophic risk through development of common standards for artificial intelligence model testing, evaluation, and verification, establish artificial intelligence diplomacy with the People's Republic of China, and for other purposes.",
-    "policy_area": null,
-    "is_econ_trade": false,
-    "latest_action_date": "2026-12-14",
-    "latest_action": "Referred to the Committee on Foreign Affairs, and in addition to the Committee on Science, Space, and Technology, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
-    "update_date": "2026-12-15T09:05:29Z",
-    "sponsors": [
-      {
-        "bioguideId": "L000607",
-        "fullName": "Rep. Liccardo, Sam T. [D-CA-16]"
-      }
-    ],
-    "url": "https://www.congress.gov/bill/119th-congress/house-bill/11406"
-  },
-  {
     "id": "119-hr-11414",
     "congress": "119",
     "bill": "HR",
@@ -237,7 +218,7 @@
     "is_econ_trade": false,
     "latest_action_date": "2026-12-02",
     "latest_action": "Held at the desk.",
-    "update_date": "2026-12-23T09:50:28Z",
+    "update_date": "2026-12-23T16:50:24Z",
     "sponsors": [
       {
         "bioguideId": "D000622",
@@ -750,7 +731,7 @@
     "is_econ_trade": false,
     "latest_action_date": "2026-07-27",
     "latest_action": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 518.",
-    "update_date": "2026-12-23T09:50:28Z",
+    "update_date": "2026-12-23T16:50:24Z",
     "sponsors": [
       {
         "bioguideId": "C001056",
@@ -769,7 +750,7 @@
     "is_econ_trade": false,
     "latest_action_date": "2026-07-27",
     "latest_action": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 496.",
-    "update_date": "2026-12-23T08:50:28Z",
+    "update_date": "2026-12-23T16:50:25Z",
     "sponsors": [
       {
         "bioguideId": "C001114",
@@ -788,7 +769,7 @@
     "is_econ_trade": false,
     "latest_action_date": "2026-07-27",
     "latest_action": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 507.",
-    "update_date": "2026-12-23T09:50:27Z",
+    "update_date": "2026-12-23T17:50:21Z",
     "sponsors": [
       {
         "bioguideId": "M001176",
@@ -2004,7 +1985,7 @@
     "is_econ_trade": false,
     "latest_action_date": "2026-02-10",
     "latest_action": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 325.",
-    "update_date": "2026-12-23T08:50:32Z",
+    "update_date": "2026-12-23T16:50:29Z",
     "sponsors": [
       {
         "bioguideId": "R000618",
@@ -2650,7 +2631,7 @@
     "is_econ_trade": false,
     "latest_action_date": "2025-10-30",
     "latest_action": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 241.",
-    "update_date": "2026-12-23T09:50:33Z",
+    "update_date": "2026-12-23T16:50:31Z",
     "sponsors": [
       {
         "bioguideId": "S001181",
@@ -2669,7 +2650,7 @@
     "is_econ_trade": false,
     "latest_action_date": "2025-10-30",
     "latest_action": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 245.",
-    "update_date": "2026-12-23T09:50:33Z",
+    "update_date": "2026-12-23T16:50:31Z",
     "sponsors": [
       {
         "bioguideId": "R000584",
@@ -2992,7 +2973,7 @@
     "is_econ_trade": true,
     "latest_action_date": "2025-09-03",
     "latest_action": "Received in the Senate and Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
-    "update_date": "2026-12-23T09:50:37Z",
+    "update_date": "2026-12-23T16:50:34Z",
     "sponsors": [
       {
         "bioguideId": "B001282",
@@ -3220,7 +3201,7 @@
     "is_econ_trade": true,
     "latest_action_date": "2025-07-24",
     "latest_action": "Received in the Senate and Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
-    "update_date": "2026-12-23T08:50:37Z",
+    "update_date": "2026-12-23T16:50:34Z",
     "sponsors": [
       {
         "bioguideId": "W000816",
@@ -3676,7 +3657,7 @@
     "is_econ_trade": false,
     "latest_action_date": "2025-05-08",
     "latest_action": "Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
-    "update_date": "2026-12-22T21:56:28Z",
+    "update_date": "2026-12-23T12:44:15Z",
     "sponsors": [
       {
         "bioguideId": "S001217",
